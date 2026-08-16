@@ -1,0 +1,35 @@
+NATHRATH ALAM N
+AI/ML Engineer | Generative AI | NLP
+
+PROFESSIONAL SUMMARY
+B.E. Computer Science (AI Specialization) graduate with hands-on experience in
+machine learning, deep learning, and NLP through internships and academic projects.
+Skilled in building and evaluating models using Python, TensorFlow, PyTorch, and
+Hugging Face Transformers.
+
+KEY SKILLS
+Python, TensorFlow, Keras, PyTorch, Hugging Face Transformers, BERT, OpenCV,
+NumPy, Pandas, Scikit-learn, OpenAI API
+
+EXPERIENCE
+Generative AI Research Intern — Neubaiics Research Hub
+- Researched and prototyped generative AI approaches for applied NLP tasks
+- Evaluated model outputs and documented findings for the research team
+
+ML Trainee — NSIC (Government of India)
+- Built and trained ML models for classification tasks
+- Assisted in data preprocessing and pipeline development
+
+PROJECTS
+Legal Document NLP Multi-Hop QA System
+- Built a question-answering system over legal documents using multi-hop reasoning
+- Achieved a 35% improvement in precision over baseline approaches
+
+Traffic Sign Recognition
+- Trained a CNN-based classifier to recognize traffic signs from image data
+
+Driver Drowsiness Detection
+- Built a real-time computer vision system using OpenCV to detect driver fatigue
+
+EDUCATION
+B.E. Computer Science (AI Specialization) — Sathyabama Institute of Science and Technology

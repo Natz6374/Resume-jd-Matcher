@@ -1,0 +1,19 @@
+Junior AI/ML Engineer — GenAI Team
+
+We're looking for a Junior AI/ML Engineer to help build retrieval-augmented
+generation (RAG) systems and LLM-powered applications.
+
+Responsibilities:
+- Build and maintain RAG pipelines using LangChain or LlamaIndex
+- Work with vector databases (Pinecone, Chroma, or FAISS) for semantic search
+- Fine-tune and evaluate transformer-based language models
+- Deploy ML services using FastAPI and Docker
+- Collaborate with product teams to ship GenAI features
+
+Requirements:
+- Bachelor's degree in Computer Science or related field
+- Experience with Python and deep learning frameworks (PyTorch/TensorFlow)
+- Familiarity with NLP concepts and transformer architectures
+- Exposure to LLM APIs (OpenAI, Anthropic, or similar)
+- Experience with RAG systems or vector search is a strong plus
+- Comfortable working in a fast-paced startup environment
